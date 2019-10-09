@@ -27,19 +27,18 @@ Die Projektplanung wird in einem elektronischen Tool vorgenommen:
 https://github.com/abrjak/fotiface.git
 ## Projektorganisation:
 Jakob Abraham
-
-Projektleitung
-
-Frontend-Design
-
-Datenbank-Design
+* Projektleitung
+* Frontend-Design
+* Datenbank-Design
 
 ## Projektressourcen:	
-Ressourcen:			Beschreibung:
-Personal:			1 Person
-Entwicklungsumgebung:	XAMPP / Visual Studio Code/ phpMyAdmin
-Programiersprachen:		PHP / HTML / CSS / Javascript / AngularJS / jQuery / SQL
-Projektrisiken und -unsicherheiten:
+### Personal:
+1 Person
+### Entwicklungsumgebung:
+XAMPP / Visual Studio Code/ phpMyAdmin
+### Programiersprachen:	
+PHP / HTML / CSS / Javascript / AngularJS / jQuery / SQL
+### Projektrisiken und -unsicherheiten:
 An welchen Risiken könnte die Fertigstellung Ihres Projektes scheitern?
 
-An meinem Zeitmanagement, oder meiner mangelnden Fähigkeit, den Projektplan einzuhalten.
+* An meinem Zeitmanagement, oder meiner mangelnden Fähigkeit, den Projektplan einzuhalten.
