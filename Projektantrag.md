@@ -8,7 +8,9 @@ Die hochgeladenen Bilder werden mithilfe eines JS-Frameworks analysiert und mög
 
 ## Projektart:
 Software-Lösung
+
 Applikation: Serverbasierend
+
 User-Interface: Webbasierend
 ##Projektgruppe	
 Jakob Abraham
@@ -16,15 +18,20 @@ Jakob Abraham
 Daniel Brodbeck
 ## Projektdauer:
 Geplanter Beginn: 	10.09.2019
+
 Geplantes Ende: 	21.10.2019
+
 Zur Verfügung stehende Lektionen in der Schule: 16
 ## Projektplanung:
 Die Projektplanung wird in einem elektronischen Tool vorgenommen:
 https://github.com/abrjak/fotiface.git
 ## Projektorganisation:
 Jakob Abraham
+
 Projektleitung
+
 Frontend-Design
+
 Datenbank-Design
 
 ## Projektressourcen:	
