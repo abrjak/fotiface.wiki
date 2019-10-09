@@ -6,12 +6,12 @@ Die Firma Ifolor möchte ihr Angebot erweitern. Anstatt dass der Kunde jedes Fot
 Projektbeschreibung:
 Die hochgeladenen Bilder werden mithilfe eines JS-Frameworks analysiert und mögliche Gesichter markiert. Jede neue Person muss vom Benutzer identifiziert werden. Alle wiederkehrenden Personen werden automatisch erkannt und indiziert. Anhand dieser Indizierung können die Bilder auch gefiltert werden. Die Bilder werden so abgelegt, dass nur der jeweilige Benutzer Zugriff auf diese hat. Der Benutzer kann seine Bilder jederzeit wieder einsehen und löschen. Für die Galerie-Ansicht werden die hochgeladenen Bilder auf Thumbnail-Grösse und -Qualität reduziert und erst nach dem Anklicken vergrössert angezeigt.
 
-## Projektart:
+### Projektart:
 Software-Lösung
-
-Applikation: Serverbasierend
-
-User-Interface: Webbasierend
+### Applikation:
+Serverbasierend
+### User-Interface:
+Webbasierend
 ##Projektgruppe	
 Jakob Abraham
 ## Projektauftraggeber/in:
